@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_BRT_003</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>E ETNIS SUPRADANA</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>E ETNIS SUPRADANA</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>e7ef1f0a-ef44-4f2c-ace1-586fd21ccfb3</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>e7ef1f0a-ef44-4f2c-ace1-586fd21ccfb3</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a45a5cb0-2924-420c-8a06-dd0795509b66</testCaseGuid>
+</TestCaseEntity>
