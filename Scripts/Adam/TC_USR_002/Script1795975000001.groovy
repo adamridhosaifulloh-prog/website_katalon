@@ -40,9 +40,11 @@ WebUI.click(findTestObject('Page_Kelola Pengguna/button_TambahPengguna'))
 
 WebUI.waitForElementVisible(findTestObject('Page_Kelola Pengguna/div_modalTambahPengguna'), 5)
 
+String uniqueEmail = 'test' + System.currentTimeMillis() + '@mtsalhuda.sch.id'
+
 WebUI.setText(findTestObject('Page_Kelola Pengguna/input_modal_name'), '12345')
 
-WebUI.setText(findTestObject('Page_Kelola Pengguna/input_modal_email'), 'test12345@mtsalhuda.sch.id')
+WebUI.setText(findTestObject('Page_Kelola Pengguna/input_modal_email'), uniqueEmail)
 
 WebUI.click(findTestObject('Page_Kelola Pengguna/button_SimpanPengguna'))
 

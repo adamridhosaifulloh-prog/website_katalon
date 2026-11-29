@@ -48,6 +48,6 @@ WebUI.setText(findTestObject('Page_Ganti Kata Sandi/input_confirm_password'), 'a
 WebUI.click(findTestObject('Page_Ganti Kata Sandi/button_SimpanKataSandi'))
 
 // Ekspektasi RTM: muncul pesan validasi minimal 6 karakter (Saat ini GAGAL karena bug D-003)
-WebUI.verifyElementVisible(findTestObject('Page_Ganti Kata Sandi/div_noticeWarn'))
+WebUI.verifyTextPresent('minimal 6 karakter', false)
 
 WebUI.closeBrowser()
