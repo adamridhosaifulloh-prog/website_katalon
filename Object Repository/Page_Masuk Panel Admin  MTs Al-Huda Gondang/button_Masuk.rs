@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>9851938f-f099-4abe-b87e-18330c07df88</webElementGuid>
+      <webElementGuid>8c58b587-7823-4504-819c-0ce2e0dd1611</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -41,7 +41,7 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>1da4181c-7449-4f02-b953-d3fd822fb194</webElementGuid>
+      <webElementGuid>69b81daf-2cda-4aad-952d-16122f554603</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,7 +49,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-primary btn-block</value>
-      <webElementGuid>9602dd4e-af6b-46e0-a84b-6200482d089d</webElementGuid>
+      <webElementGuid>17ec7ef3-da05-4c16-a1e1-347e227471c8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Masuk</value>
-      <webElementGuid>8f1a4a7f-b64e-4552-bfb6-46c170007139</webElementGuid>
+      <webElementGuid>bd28f751-ce9b-45fb-a682-f1c45d842e65</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-5889e8f4ab8798d244ecbbc51aa6e324</value>
-      <webElementGuid>588da62d-f84b-42a3-8911-0c6402c24d4b</webElementGuid>
+      <webElementGuid>7e8d7720-9206-4d42-a783-319fcec900a6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn ')]</value>
-      <webElementGuid>096644de-9282-43d8-88d8-d6f5c370039a</webElementGuid>
+      <webElementGuid>dbb5853a-9e3b-41cb-bcb2-f692af8b320a</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn ')]</value>
-      <webElementGuid>48ecfa1e-897a-49e8-98fa-e001e2da147c</webElementGuid>
+      <webElementGuid>de928f52-3650-40b1-89b5-331381077a4d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -89,6 +89,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'submit' and (text() = 'Masuk' or . = 'Masuk')]</value>
-      <webElementGuid>8bcd738f-458c-45c5-982a-097cab6029c8</webElementGuid>
+      <webElementGuid>72609529-385b-4b9b-a5d1-cd25caf23e91</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

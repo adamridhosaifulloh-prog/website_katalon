@@ -13,6 +13,10 @@
          <key>XPATH</key>
          <value>//*[@type = 'submit']</value>
       </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'submit' and (text() = 'Keluar' or . = 'Keluar')]</value>
+      </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
    <smartLocatorCollection>
@@ -29,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>1966f1d9-51b2-4b6f-a26a-ab6b227171cd</webElementGuid>
+      <webElementGuid>317d1ecc-3eab-4bfa-8eaf-b3c7831ad82b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +41,7 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>3a8d8291-342e-401f-8813-b2d96f6a5b7c</webElementGuid>
+      <webElementGuid>010ed316-737e-4fce-bb75-cfbb000bdd6c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +49,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-outline</value>
-      <webElementGuid>622ebd6f-4902-44be-8826-31f3750f239d</webElementGuid>
+      <webElementGuid>f7bcc338-34f4-43fb-8f3d-2743f5730f5f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -53,7 +57,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Keluar</value>
-      <webElementGuid>bfbdf4a7-0286-4a19-8a3a-bbab8490176f</webElementGuid>
+      <webElementGuid>98afd7d0-32d0-43a1-baeb-8225642d2844</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +65,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-9079020a2e38f5631afdd3ace81c44b3</value>
-      <webElementGuid>dd6d4d5c-f605-40f2-ae11-31d3f9fac254</webElementGuid>
+      <webElementGuid>af1c19cb-de6e-4209-96c7-de161fa6faf7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +73,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@type = 'submit']</value>
-      <webElementGuid>b5f53ddd-1d11-497f-bfbc-9c0da0f8d9dc</webElementGuid>
+      <webElementGuid>1c8eda11-ea84-4f95-a20b-25de64bcecb0</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +81,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@type = 'submit']</value>
-      <webElementGuid>7f79af81-577a-43f0-a4bc-74f5cf36f3b1</webElementGuid>
+      <webElementGuid>1702b2a6-25b7-41f2-b543-c8dcd8d8868e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,6 +89,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'submit' and (text() = 'Keluar' or . = 'Keluar')]</value>
-      <webElementGuid>019f1ce0-f632-4008-938b-820f2e61d33d</webElementGuid>
+      <webElementGuid>302040bb-8a2e-4492-a3d3-5dfa39baa82c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

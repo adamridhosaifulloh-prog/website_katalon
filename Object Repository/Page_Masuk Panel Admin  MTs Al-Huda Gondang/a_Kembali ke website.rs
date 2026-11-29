@@ -13,6 +13,10 @@
          <key>XPATH</key>
          <value>//*[@href = '/web_mts-alhuda']</value>
       </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@href = '/web_mts-alhuda' and (text() = '← Kembali ke website' or . = '← Kembali ke website')]</value>
+      </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
    <smartLocatorCollection>
@@ -29,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>36db6a81-f58c-4c29-819a-1b2d8ad3979f</webElementGuid>
+      <webElementGuid>c3fc724c-9537-405a-ad14-0f6e8dce4b49</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +41,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/web_mts-alhuda</value>
-      <webElementGuid>77cf0afe-00ef-4b95-9ab9-995cbeda716c</webElementGuid>
+      <webElementGuid>4f1f51e6-a7e3-451b-a103-8b0ae554e20e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +49,7 @@
       <name>text</name>
       <type>Main</type>
       <value>← Kembali ke website</value>
-      <webElementGuid>8c5cb87e-6044-4d61-9fbd-a8d22aa565e4</webElementGuid>
+      <webElementGuid>81ebc227-b4e0-4ac8-8c44-7de457571709</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +57,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-566e0db6c9413bae13d40a8665493fd0</value>
-      <webElementGuid>e8e847a3-d5c6-4ec4-9ba6-ddd6efca42cc</webElementGuid>
+      <webElementGuid>b1c76f59-af62-49c8-a96e-5cff1f8d2dbb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +65,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@href = '/web_mts-alhuda']</value>
-      <webElementGuid>c267498a-c3ef-41ef-96e9-2f23fd0e59b1</webElementGuid>
+      <webElementGuid>a4669206-6f62-4b9c-99c2-d717ea80094f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,7 +73,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@href = '/web_mts-alhuda']</value>
-      <webElementGuid>da285a05-5d32-487d-992f-ab9b30549ef3</webElementGuid>
+      <webElementGuid>820f48a6-86b3-4bd4-bce7-4f4595847143</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +81,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '/web_mts-alhuda' and (text() = '← Kembali ke website' or . = '← Kembali ke website')]</value>
-      <webElementGuid>7f8b243d-0f7d-483b-aa3a-0a625c161cd9</webElementGuid>
+      <webElementGuid>fdc82a1d-b197-47ba-a2e1-65d5590eae64</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
