@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_LOG_OO2</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>E ADAM RIDHO SAIFULLOH</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>E ADAM RIDHO SAIFULLOH</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>e2917696-9b35-4aa9-9192-fff9ee839ff4</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>e2917696-9b35-4aa9-9192-fff9ee839ff4</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d6e7e824-2fbb-425b-baea-2db5e30d1363</testCaseGuid>
+</TestCaseEntity>
