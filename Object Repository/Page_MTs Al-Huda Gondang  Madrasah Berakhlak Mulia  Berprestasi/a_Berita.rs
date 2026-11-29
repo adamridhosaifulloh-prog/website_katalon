@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Berita</name>
+   <tag></tag>
+   <elementGuidId>fbcd0625-e6e8-455b-a3d4-35adc006f98c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;Navigasi\ utama&quot;] [href=&quot;\/web_mts-alhuda\/berita&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-label = 'Navigasi utama']//*[@href = '/web_mts-alhuda/berita']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Berita&quot;s]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>78cc9297-a3d7-433a-819e-07d22b98d285</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/web_mts-alhuda/berita</value>
+      <webElementGuid>e7c0b76c-905d-49c1-9acd-b7b48e7bc901</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Berita</value>
+      <webElementGuid>7c998168-a536-4194-8265-bd38083281bd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-476a2f854fd5ad2bd1aff987f8f6e9ec</value>
+      <webElementGuid>17103098-0848-4a98-88a4-7b3b19138aa6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Navigasi utama']//*[@href = '/web_mts-alhuda/berita']</value>
+      <webElementGuid>8a85884f-ed72-4afc-aefa-d839198abae2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Navigasi utama']//*[@href = '/web_mts-alhuda/berita']</value>
+      <webElementGuid>b35c9c1e-938d-4cf4-bb82-ec3fefb0266c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/web_mts-alhuda/berita' and (text() = 'Berita' or . = 'Berita')]</value>
+      <webElementGuid>7cdccf71-d7ec-4084-9249-fa1b068cf209</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

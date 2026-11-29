@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Status Berita</name>
+   <tag></tag>
+   <elementGuidId>a49ace43-d4f9-4f5c-ba76-00c7715fcd70</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#status</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'status']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Status Berita&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>1bfacea6-1e74-4dfc-b8ce-ef1b19e0acd3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>status</value>
+      <webElementGuid>e9a8146f-9926-4bd2-853d-56af599cf560</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>status</value>
+      <webElementGuid>a0401730-1e24-442f-9d25-222e94c26032</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    Terbit
+                    Draft
+                    Arsip
+                </value>
+      <webElementGuid>2d0f7dd8-611a-423a-b52f-a6cd2e584961</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d6d44003af1eeb8c8ca8c64a82b96d8b</value>
+      <webElementGuid>49c2c537-52a9-4b66-a15c-5b9b5144bc1b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'status']</value>
+      <webElementGuid>b19e73c5-3684-4a06-bce7-0081b8e804a1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'status']</value>
+      <webElementGuid>242a35f4-9ccc-4949-a61b-e5dce8737701</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'status' and @name = 'status' and (text() = '
+                    Terbit
+                    Draft
+                    Arsip
+                ' or . = '
+                    Terbit
+                    Draft
+                    Arsip
+                ')]</value>
+      <webElementGuid>187ca4bb-a53c-4972-b7c4-865213bbef0d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

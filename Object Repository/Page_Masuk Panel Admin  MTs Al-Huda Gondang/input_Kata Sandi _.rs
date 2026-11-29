@@ -10,12 +10,12 @@
          <value>#password</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//*[@id = 'password']</value>
-      </entry>
-      <entry>
          <key>BASIC</key>
          <value>//*[@id = 'password' and @name = 'password' and @type = 'password']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'password']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -33,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>4a1c54f1-5936-4cfd-a639-39956aeb37a8</webElementGuid>
+      <webElementGuid>5419032d-e80b-4de8-a6dd-918d327c467f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -41,7 +41,7 @@
       <name>id</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>227bc40b-5477-4f31-b666-81a059c4ed47</webElementGuid>
+      <webElementGuid>f11dd886-a16a-478b-bd38-1a8e8db35220</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -49,7 +49,7 @@
       <name>name</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>218a0248-ac05-407c-b03d-030b4d7df878</webElementGuid>
+      <webElementGuid>f671b279-8890-4efb-8c07-fd0385834e4b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>type</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>7d7b5194-d051-4b59-b2b0-be78b2b98691</webElementGuid>
+      <webElementGuid>19572de8-14e4-4c31-a884-188430a8f3f7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>autocomplete</name>
       <type>Main</type>
       <value>current-password</value>
-      <webElementGuid>4072bf0a-f7f7-4df0-a45c-7ac19304905a</webElementGuid>
+      <webElementGuid>9128b331-735c-488c-975b-749eadfb6037</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-9e9af563cb0d5d92f852b4749a4d17cd</value>
-      <webElementGuid>6d26e456-7915-46c8-a9ee-5c8b3ec7fb2d</webElementGuid>
+      <webElementGuid>e405e422-9afc-4222-a44b-901c5654b058</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@id = 'password']</value>
-      <webElementGuid>63e3e3c9-56b4-49f7-8f19-5726c0d5b7b5</webElementGuid>
+      <webElementGuid>bd6115b5-a711-4bbd-9b8e-1a29c7850c0f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@id = 'password']</value>
-      <webElementGuid>92a839c4-1fbd-4ecc-bec4-82aec4cb4384</webElementGuid>
+      <webElementGuid>1d8fa659-4c6d-4c36-a86a-bdbb9b998402</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -97,6 +97,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@id = 'password' and @name = 'password' and @type = 'password']</value>
-      <webElementGuid>42c48f0a-842a-474a-8850-8dae83e689c1</webElementGuid>
+      <webElementGuid>54d9c711-b37b-4e23-889f-5ae4aacbbcab</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
