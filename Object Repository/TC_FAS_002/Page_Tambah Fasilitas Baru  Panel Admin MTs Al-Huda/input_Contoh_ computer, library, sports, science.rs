@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Contoh_ computer, library, sports, science</name>
+   <tag></tag>
+   <elementGuidId>e52e0901-423b-49e1-8096-22dfd8205a80</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#icon</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'icon']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'text' and @id = 'icon' and @name = 'icon' and @placeholder = 'Contoh: computer, library, sports, science']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Contoh: computer, library, sports, science&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>7e49880d-6d84-41fc-865e-98ad1be56dc0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>e16c24b6-3343-4fee-9f77-2d4f6bebbd93</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>icon</value>
+      <webElementGuid>57840c5a-b5b3-4f3b-bc6a-03fc91690bc9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>icon</value>
+      <webElementGuid>b224d567-b534-4513-b989-9a808d3ad9da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Contoh: computer, library, sports, science</value>
+      <webElementGuid>4adf5491-b03d-46f5-818b-354a845fc435</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-41a6b7a0ac7de751a41747aa66f7a7bc</value>
+      <webElementGuid>c8ecd626-268c-4b04-ace0-2e78a9f00886</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'icon']</value>
+      <webElementGuid>2d87cb88-e3e2-4939-9484-0ef1e8f3f7bb</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'icon']</value>
+      <webElementGuid>f30c9827-6917-4dfb-8b08-3aabe9310640</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @id = 'icon' and @name = 'icon' and @placeholder = 'Contoh: computer, library, sports, science']</value>
+      <webElementGuid>8e002189-d6f5-47bd-bbcb-e10e4f8d4a76</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

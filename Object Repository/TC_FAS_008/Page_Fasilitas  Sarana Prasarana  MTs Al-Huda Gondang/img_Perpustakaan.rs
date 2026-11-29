@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Perpustakaan</name>
+   <tag></tag>
+   <elementGuidId>d24061d1-3222-44a4-b60d-a3b80b1c8500</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@alt = 'Perpustakaan']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[alt=&quot;Perpustakaan&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=img[name=&quot;Perpustakaan&quot;s]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>314e69aa-cfce-435b-8382-e2a5f0083116</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/uploads/fasilitas/fasilitas_1795879759_2ed22f8b.jpg</value>
+      <webElementGuid>f68e2cc9-95ee-40e7-a853-62a521cdc1a8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>Perpustakaan</value>
+      <webElementGuid>3fc0525f-82a2-45ac-9937-fa1b88d46905</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-3fdf085c5e82b929e99afbc62836d765</value>
+      <webElementGuid>1668fe7b-f914-4630-942d-8aab46b93fe2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@alt = 'Perpustakaan']</value>
+      <webElementGuid>44c131b8-53a5-483f-be65-e454f966860e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@alt = 'Perpustakaan']</value>
+      <webElementGuid>25d0b8f8-26b4-43ff-9464-53ab7e373bef</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/uploads/fasilitas/fasilitas_1795879759_2ed22f8b.jpg' and @alt = 'Perpustakaan']</value>
+      <webElementGuid>7f3b35d9-1d61-4b72-a9ac-e6ed319e8d73</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

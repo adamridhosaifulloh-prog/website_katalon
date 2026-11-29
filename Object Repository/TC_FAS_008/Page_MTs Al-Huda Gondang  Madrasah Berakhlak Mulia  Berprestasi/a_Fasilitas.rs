@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Fasilitas</name>
+   <tag></tag>
+   <elementGuidId>132cfad7-ed46-4c85-be05-bc24aff1f3ee</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;Navigasi\ utama&quot;] [href=&quot;\/web_mts-alhuda\/fasilitas&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-label = 'Navigasi utama']//*[@href = '/web_mts-alhuda/fasilitas']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@href = '/web_mts-alhuda/fasilitas' and (text() = 'Fasilitas' or . = 'Fasilitas')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Fasilitas&quot;s]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>f2ea7fe7-6194-4cf2-bca0-0f98d75dc34b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/web_mts-alhuda/fasilitas</value>
+      <webElementGuid>cc64448a-790a-4665-9472-e88242e8025d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Fasilitas</value>
+      <webElementGuid>3a3d2e72-58a1-4142-8376-32703e3bc3da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7927b01f8d0e69b32e4d0805715df96b</value>
+      <webElementGuid>effe76dd-efc5-4d75-b560-c75878463208</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Navigasi utama']//*[@href = '/web_mts-alhuda/fasilitas']</value>
+      <webElementGuid>321c8bb7-fe4d-4f54-aa7e-c47214dab7b9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Navigasi utama']//*[@href = '/web_mts-alhuda/fasilitas']</value>
+      <webElementGuid>43062550-5e6c-455d-a28d-bd774260e9e1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/web_mts-alhuda/fasilitas' and (text() = 'Fasilitas' or . = 'Fasilitas')]</value>
+      <webElementGuid>ad675d0d-f08e-4721-9d17-c4b2f14d94fb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
