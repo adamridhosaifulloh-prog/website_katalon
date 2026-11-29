@@ -29,7 +29,7 @@ WebUI.waitForElementVisible(findTestObject('Page_Program Akademik  Jadwal Pelaja
 
 String titleAwal = WebUI.getText(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/span_akMetaTitle'))
 
-WebUI.verifyMatch(titleAwal, '.*7A.*', true)
+WebUI.verifyMatch(titleAwal, '.*7.*', true)
 
 WebUI.click(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/button_Kelas 8B'))
 

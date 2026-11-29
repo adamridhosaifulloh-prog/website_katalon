@@ -27,7 +27,7 @@ WebUI.waitForElementVisible(findTestObject('Page_Rekap & Koreksi Presensi Guru/i
 
 String badgeBefore = WebUI.getText(findTestObject('Page_Rekap & Koreksi Presensi Guru/span_prCountBadge'))
 
-WebUI.setText(findTestObject('Page_Rekap & Koreksi Presensi Guru/input_prSearchInput'), 'Ahmad')
+WebUI.setText(findTestObject('Page_Rekap & Koreksi Presensi Guru/input_prSearchInput'), 'SARMIN')
 
 WebUI.delay(1)
 

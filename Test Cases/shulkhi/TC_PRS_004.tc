@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description>Menguji fitur pencarian guru dengan nama yang terdaftar ('Ahmad')</description>
+   <description>Menguji fitur pencarian guru dengan nama yang terdaftar ('SARMIN')</description>
    <name>TC_PRS_004</name>
    <tag></tag>
    <integratedEntity>
