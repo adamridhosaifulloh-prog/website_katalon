@@ -24,11 +24,11 @@ WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('http://localhost/web-mts-alhuda/admin')
 
-WebUI.setText(findTestObject('Page_Masuk Panel Admin  MTs Al-Huda Gondang/input_Nama Pengguna atau Email _'), 'admin')
+WebUI.setText(findTestObject('Page_Login Admin/input_identifier'), 'admin')
 
-WebUI.setEncryptedText(findTestObject('Page_Masuk Panel Admin  MTs Al-Huda Gondang/input_Kata Sandi _'), 'tzH6RvlfSTg=')
+WebUI.setEncryptedText(findTestObject('Page_Login Admin/input_password'), 'tzH6RvlfSTg=')
 
-WebUI.click(findTestObject('Page_Masuk Panel Admin  MTs Al-Huda Gondang/button_Masuk'))
+WebUI.click(findTestObject('Page_Login Admin/button_masuk'))
 
 WebUI.waitForPageLoad(10)
 
