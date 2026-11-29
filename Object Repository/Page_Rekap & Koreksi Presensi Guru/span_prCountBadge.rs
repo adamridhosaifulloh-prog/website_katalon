@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_prCountBadge</name>
+   <tag></tag>
+   <elementGuidId>d026ddf3-f5d0-4fdb-bdb3-a59978b6e61f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prCountBadge']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prCountBadge</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>58c4ad0f-600a-4ca2-b1a4-ce9d6598fdc9</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

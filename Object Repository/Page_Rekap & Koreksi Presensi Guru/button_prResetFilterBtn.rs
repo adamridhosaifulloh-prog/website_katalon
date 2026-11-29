@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_prResetFilterBtn</name>
+   <tag></tag>
+   <elementGuidId>19c9385c-d1b2-4e03-a8a0-acddf204186e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prResetFilterBtn']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prResetFilterBtn</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>1eb2f0d6-8381-412e-a25b-6ab898feda46</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

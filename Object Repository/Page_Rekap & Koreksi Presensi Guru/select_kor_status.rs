@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_kor_status</name>
+   <tag></tag>
+   <elementGuidId>3c7fee7a-3e53-4724-9d4f-a509d7fc1a82</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='kor_status']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#kor_status</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>01dd698d-04d2-4de8-a255-f6730a0ea545</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

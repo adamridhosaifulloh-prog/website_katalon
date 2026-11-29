@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_kor_check_out</name>
+   <tag></tag>
+   <elementGuidId>74e9413d-d4b0-48d8-bed9-12117d05b66c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='kor_check_out']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#kor_check_out</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>f11bc747-7b6d-48cb-838f-353ceca556ed</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

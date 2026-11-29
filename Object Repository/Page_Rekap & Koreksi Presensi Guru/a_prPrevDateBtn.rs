@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_prPrevDateBtn</name>
+   <tag></tag>
+   <elementGuidId>db4da2b9-6957-47cf-ab09-319ca38a3ce4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prPrevDateBtn']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prPrevDateBtn</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>07d12a67-fd5d-49c6-a35b-8938eb17f1a4</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_panelBoard</name>
+   <tag></tag>
+   <elementGuidId>409a35eb-a24b-412f-a229-2a1b75ca3beb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='panel-board']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#panel-board</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>1ccb4aa8-92e0-4a0f-9240-3c154c85d3cd</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

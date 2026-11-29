@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description></description>
+   <description>Menguji perpindahan mode tampilan Papan Mingguan dan Tabel Ringkas</description>
    <name>TC_AKD_005</name>
    <tag></tag>
    <integratedEntity>

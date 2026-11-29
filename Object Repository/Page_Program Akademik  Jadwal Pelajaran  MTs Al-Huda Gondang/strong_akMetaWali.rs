@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>strong_akMetaWali</name>
+   <tag></tag>
+   <elementGuidId>11eeca31-a4ea-4c2a-be6d-87d322fcc1cb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='akMetaWali']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#akMetaWali</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>strong</value>
+      <webElementGuid>02bbbe3d-b72f-46db-8b64-a030062c1e48</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

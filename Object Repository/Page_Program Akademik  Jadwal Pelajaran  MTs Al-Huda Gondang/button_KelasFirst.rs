@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_KelasFirst</name>
+   <tag></tag>
+   <elementGuidId>66eaa984-39c4-410e-8501-9f867654ab22</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[contains(@class,'ak-class-tab')])[1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.ak-class-tab:first-child</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>f9e1272a-eabf-4115-ba65-93c521685f35</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

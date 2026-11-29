@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_statBelum</name>
+   <tag></tag>
+   <elementGuidId>92454800-3a37-4c58-b704-e4538ed5405a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@data-card-filter='belum_group']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button[data-card-filter='belum_group']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>6f04f638-e01b-47ca-9e73-f878f4854a20</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

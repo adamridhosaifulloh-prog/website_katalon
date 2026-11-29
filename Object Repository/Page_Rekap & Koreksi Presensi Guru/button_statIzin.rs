@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_statIzin</name>
+   <tag></tag>
+   <elementGuidId>9a711685-8ffb-45ae-812c-6e87df110764</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@data-card-filter='izin_group']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button[data-card-filter='izin_group']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>eb8e51ae-9579-4e9b-bfb4-a29afe83b627</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

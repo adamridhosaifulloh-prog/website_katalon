@@ -17,12 +17,32 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
+import java.time.LocalDate as LocalDate
 
-WebUI.openBrowser(null)
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('http://localhost/web-mts-alhuda/akademik')
 
+WebUI.waitForElementVisible(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/span_akMetaTitle'), 10)
+
+String titleAwal = WebUI.getText(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/span_akMetaTitle'))
+
+WebUI.verifyMatch(titleAwal, '.*7A.*', true)
+
 WebUI.click(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/button_Kelas 8B'))
+
+WebUI.verifyElementAttributeValue(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/button_Kelas 8B'), 'aria-selected', 'true', 5)
+
+String title8B = WebUI.getText(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/span_akMetaTitle'))
+
+WebUI.verifyMatch(title8B, '.*8B.*', true)
 
 WebUI.click(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/span_Kelas 9A'))
 
+String title9A = WebUI.getText(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/span_akMetaTitle'))
+
+WebUI.verifyMatch(title9A, '.*9A.*', true)
+
+WebUI.closeBrowser()

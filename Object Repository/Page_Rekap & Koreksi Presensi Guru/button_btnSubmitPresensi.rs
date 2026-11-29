@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_btnSubmitPresensi</name>
+   <tag></tag>
+   <elementGuidId>ce06d229-b2e6-4807-9104-c6a3cc54c95c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='btnSubmitPresensi']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnSubmitPresensi</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>69ec2ecb-e938-45d3-9869-ae9fa1e4d88a</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

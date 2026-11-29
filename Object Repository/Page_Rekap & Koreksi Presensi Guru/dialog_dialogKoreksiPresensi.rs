@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dialog_dialogKoreksiPresensi</name>
+   <tag></tag>
+   <elementGuidId>dcb33357-9890-457e-8357-c1b7395b4549</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='dialogKoreksiPresensi']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#dialogKoreksiPresensi</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>dialog</value>
+      <webElementGuid>e8e1ffe9-b99d-47b2-b44f-8bc605f7bf25</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

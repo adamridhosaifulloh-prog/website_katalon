@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_btnOpenNewPresensi</name>
+   <tag></tag>
+   <elementGuidId>aee53942-9fa0-48ec-839e-8782186309f4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='btnOpenNewPresensi']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnOpenNewPresensi</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>0b7fd83f-0d32-4fb5-a2ee-2dafcf4ba54d</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

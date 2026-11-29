@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_prBackTodayBtn</name>
+   <tag></tag>
+   <elementGuidId>556598ea-53de-4b1b-a676-7c7841218fe7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prBackTodayBtn']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prBackTodayBtn</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>1f29c453-4d99-4759-84ca-4a4a9dbaeb2c</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

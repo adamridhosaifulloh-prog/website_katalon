@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_btnCancelDialog</name>
+   <tag></tag>
+   <elementGuidId>37ba2912-2fce-47de-be2c-463c594541ba</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='btnCancelDialog']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnCancelDialog</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>854b6d6b-a9ec-42e3-8c48-292f27996f1a</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

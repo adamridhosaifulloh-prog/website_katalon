@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_KoreksiFirstRow</name>
+   <tag></tag>
+   <elementGuidId>6899464d-3539-4f5f-b6cc-cc1969158bfd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@data-edit-presensi])[1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button[data-edit-presensi]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>e49b345e-20b8-43fb-947e-4c403c5b1a6f</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

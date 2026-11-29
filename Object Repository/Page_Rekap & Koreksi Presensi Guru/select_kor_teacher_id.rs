@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_kor_teacher_id</name>
+   <tag></tag>
+   <elementGuidId>8e647028-904c-4000-98c5-8fccc2edda53</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='kor_teacher_id']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#kor_teacher_id</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>5002ea74-b891-48e6-aedc-ce560c1ba29e</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

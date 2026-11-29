@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Menguji filter kartu statistik dan dropdown 10 opsi status presensi</description>
+   <name>TC_PRS_008</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>E MUHAMMAD NUR SHULKHI MAULANA</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>E MUHAMMAD NUR SHULKHI MAULANA</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>8fcf8622-a6cd-4ce7-ba1f-5f177d58191c</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>8fcf8622-a6cd-4ce7-ba1f-5f177d58191c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f63d9b43-91c5-4a3c-9e45-6a5885516807</testCaseGuid>
+</TestCaseEntity>

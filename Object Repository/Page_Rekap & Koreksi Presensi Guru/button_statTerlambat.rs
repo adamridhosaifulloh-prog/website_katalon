@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_statTerlambat</name>
+   <tag></tag>
+   <elementGuidId>16ecfb8e-3264-4bd5-8c5d-e5535ec6da20</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@data-card-filter='terlambat']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button[data-card-filter='terlambat']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>eff66cba-cc7c-4562-b7e1-53cb340bfbe2</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
