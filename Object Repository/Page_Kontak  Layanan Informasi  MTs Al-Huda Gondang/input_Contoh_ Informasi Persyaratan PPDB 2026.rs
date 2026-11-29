@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Contoh_ Informasi Persyaratan PPDB 2026</name>
+   <tag></tag>
+   <elementGuidId>9c12abf4-c7a0-48a3-873f-7c7de186e343</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'contact_subject']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#contact_subject</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Contoh: Informasi Persyaratan PPDB 2026&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>ccb820b1-367b-4361-ad41-cd764e7fd763</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>f60e6131-0a26-4f9b-8460-dacb96315058</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>contact_subject</value>
+      <webElementGuid>0bdc423f-16a4-408e-8e51-c984968f9074</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>subject</value>
+      <webElementGuid>0242b517-e69d-4064-838e-f18072deff5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Contoh: Informasi Persyaratan PPDB 2026</value>
+      <webElementGuid>f3f9712b-01ce-48d4-9c41-2d3b340b050c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-120c56130f887f199ce247d7521cee54</value>
+      <webElementGuid>234ae4fd-78bd-408e-8960-93b3f7366bc8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'contact_subject']</value>
+      <webElementGuid>a3d516c9-b8a5-4805-96bc-26fe7fb0c33e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'contact_subject']</value>
+      <webElementGuid>b91c9ac7-1dd4-4651-971d-7745ac052d60</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @id = 'contact_subject' and @name = 'subject' and @placeholder = 'Contoh: Informasi Persyaratan PPDB 2026']</value>
+      <webElementGuid>5485a29e-41e8-4924-aa88-a25004c5606b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

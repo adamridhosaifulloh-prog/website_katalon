@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_KTK_001</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>E DINDA FEBIOLA RACHMAWATI</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>E DINDA FEBIOLA RACHMAWATI</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>b2014156-4b79-4f04-9ea7-465324cd117b</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>b2014156-4b79-4f04-9ea7-465324cd117b</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1d19717f-7360-4752-a830-8b992ec5b08c</testCaseGuid>
+</TestCaseEntity>
