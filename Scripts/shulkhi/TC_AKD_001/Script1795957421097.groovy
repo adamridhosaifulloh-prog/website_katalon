@@ -26,5 +26,3 @@ WebUI.click(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda
 
 WebUI.click(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/span_Kelas 9A'))
 
-WebUI.closeBrowser()
-

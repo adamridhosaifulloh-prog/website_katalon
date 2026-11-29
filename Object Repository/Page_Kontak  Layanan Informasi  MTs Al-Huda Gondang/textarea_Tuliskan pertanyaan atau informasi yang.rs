@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_Tuliskan pertanyaan atau informasi yang</name>
+   <tag></tag>
+   <elementGuidId>849020bd-2c7a-45fc-9103-2e4c9a31571e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'contact_message']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#contact_message</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Tuliskan pertanyaan atau informasi yang ingin Anda tanyakan...&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>7b9d23ec-4b7d-464e-9f89-d7eb83fa2f6f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>contact_message</value>
+      <webElementGuid>05ddb97c-2ef2-43aa-8fbf-6b31e6a805b8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>message</value>
+      <webElementGuid>011bf482-685d-4dda-98a2-86b2119d2739</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rows</name>
+      <type>Main</type>
+      <value>5</value>
+      <webElementGuid>943dd2a7-765c-4e8a-8820-7064910e9620</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Tuliskan pertanyaan atau informasi yang ingin Anda tanyakan...</value>
+      <webElementGuid>8278425c-5bf7-4350-8b46-b7ca7ea836a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-470c022be12a4fe34b731f9da516b713</value>
+      <webElementGuid>3e087725-b4bb-4c55-a35b-374f7613f136</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'contact_message']</value>
+      <webElementGuid>778c1c2b-9cf1-4e53-9509-425e73200276</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'contact_message']</value>
+      <webElementGuid>5610e927-f277-4a87-85bf-1cfddd17cab1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@id = 'contact_message' and @name = 'message' and @placeholder = 'Tuliskan pertanyaan atau informasi yang ingin Anda tanyakan...']</value>
+      <webElementGuid>4d4d8b2e-c0b4-4571-af8c-c044598588b5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

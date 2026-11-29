@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_JAD_001</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>E MUHAMMAD AFIF RAMDHANI</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>265a6b2d-bdc5-45f9-b707-7d81db2e43e4</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>E MUHAMMAD AFIF RAMDHANI</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>265a6b2d-bdc5-45f9-b707-7d81db2e43e4</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>21658189-18bb-4856-8c92-05ce4d2873ce</testCaseGuid>
+</TestCaseEntity>
