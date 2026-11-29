@@ -22,8 +22,6 @@ WebUI.openBrowser(null)
 
 WebUI.navigateToUrl('http://localhost/web-mts-alhuda/akademik')
 
-WebUI.rightClick(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/h3_Rumpun PAI  Kepesantrenan'))
-
 WebUI.assertElementText(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/h3_Rumpun PAI  Kepesantrenan'), 
     'Rumpun PAI & Kepesantrenan', 0)
 
