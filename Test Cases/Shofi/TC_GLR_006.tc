@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_GLR_006</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>E SHOFI MAULANA SHOFA</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>E SHOFI MAULANA SHOFA</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>ae719caa-f04c-4918-a2f8-696c36060697</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>ae719caa-f04c-4918-a2f8-696c36060697</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>562b5357-0e36-4354-bae9-1f583024f516</testCaseGuid>
+</TestCaseEntity>

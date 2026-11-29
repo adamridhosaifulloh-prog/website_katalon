@@ -1,32 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>TC_LOG_001</name>
+   <name>TC_GLR_004</name>
    <tag></tag>
    <integratedEntity>
       <productName>TESTOPS</productName>
       <properties>
          <entry>
             <key>createdByName</key>
-            <value>E ADAM RIDHO SAIFULLOH</value>
+            <value>E SHOFI MAULANA SHOFA</value>
          </entry>
          <entry>
             <key>lastModifiedByName</key>
-            <value>E ADAM RIDHO SAIFULLOH</value>
+            <value>E SHOFI MAULANA SHOFA</value>
          </entry>
          <entry>
             <key>createdByUuid</key>
-            <value>e2917696-9b35-4aa9-9192-fff9ee839ff4</value>
+            <value>ae719caa-f04c-4918-a2f8-696c36060697</value>
          </entry>
          <entry>
             <key>lastModifiedByUuid</key>
-            <value>e2917696-9b35-4aa9-9192-fff9ee839ff4</value>
+            <value>ae719caa-f04c-4918-a2f8-696c36060697</value>
          </entry>
       </properties>
       <type>TESTCASE</type>
    </integratedEntity>
    <comment></comment>
-   <origin>WEB_RECORDER</origin>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>d00b24b0-ee87-470d-a81b-eea1adeb4878</testCaseGuid>
+   <testCaseGuid>b798f57b-2967-4be8-b7c0-18ab634daf8a</testCaseGuid>
 </TestCaseEntity>
