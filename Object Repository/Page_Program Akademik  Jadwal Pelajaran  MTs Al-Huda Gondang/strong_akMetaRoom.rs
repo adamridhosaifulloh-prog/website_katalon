@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>strong_akMetaRoom</name>
+   <tag></tag>
+   <elementGuidId>8b019cee-8885-4f7f-82c3-c38b4ec30294</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='akMetaRoom']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#akMetaRoom</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>strong</value>
+      <webElementGuid>4cfe646c-e72e-41e0-a715-731582439eb7</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>tr_prNoFilterMatchRow</name>
+   <tag></tag>
+   <elementGuidId>469cb200-a4f2-4b0c-93d1-822675defa7f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prNoFilterMatchRow']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prNoFilterMatchRow</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>tr</value>
+      <webElementGuid>ad7c5693-a94d-4ab9-99a7-1b576b3bb973</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

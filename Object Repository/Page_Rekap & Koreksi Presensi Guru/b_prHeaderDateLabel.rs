@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>b_prHeaderDateLabel</name>
+   <tag></tag>
+   <elementGuidId>27fd6c8e-79d1-424e-bfb9-24ba46fa9bae</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prHeaderDateLabel']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prHeaderDateLabel</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>b</value>
+      <webElementGuid>52df131c-92d4-4470-9b52-011e873b8c7d</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

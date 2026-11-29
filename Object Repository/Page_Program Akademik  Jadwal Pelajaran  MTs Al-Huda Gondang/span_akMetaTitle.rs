@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_akMetaTitle</name>
+   <tag></tag>
+   <elementGuidId>29690e31-e802-4112-bc03-6f6f9e6dc15c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='akMetaTitle']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#akMetaTitle</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>1ad7059e-4e7e-41ad-a902-21b64d8924fd</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

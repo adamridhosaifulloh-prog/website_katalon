@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_KelasLast</name>
+   <tag></tag>
+   <elementGuidId>e120b381-82cb-4135-a2f7-2e161bc4c79f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[contains(@class,'ak-class-tab')])[last()]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.ak-class-tab:last-child</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>9cf84da7-7fc6-445f-96a7-1d147d65a6ee</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

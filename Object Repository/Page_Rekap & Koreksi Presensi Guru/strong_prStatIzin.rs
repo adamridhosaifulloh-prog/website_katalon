@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>strong_prStatIzin</name>
+   <tag></tag>
+   <elementGuidId>7a4db092-3443-470b-a398-0c8c5859d991</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prStatIzin']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prStatIzin</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>strong</value>
+      <webElementGuid>30aa21af-ccc2-4d6b-a7d0-fdb4924b4149</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

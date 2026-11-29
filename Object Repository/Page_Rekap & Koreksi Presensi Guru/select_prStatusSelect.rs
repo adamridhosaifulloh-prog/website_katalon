@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_prStatusSelect</name>
+   <tag></tag>
+   <elementGuidId>5164a772-1a24-47de-ac4d-0b1e0e15b40c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prStatusSelect']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prStatusSelect</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>4dc51e92-b6a7-4659-b453-aef7c8b2f12f</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

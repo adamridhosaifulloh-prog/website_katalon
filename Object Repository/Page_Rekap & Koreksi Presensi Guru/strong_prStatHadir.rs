@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>strong_prStatHadir</name>
+   <tag></tag>
+   <elementGuidId>f17a204f-a09a-4fff-9f11-899479c72c11</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prStatHadir']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prStatHadir</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>strong</value>
+      <webElementGuid>eda7c4fa-9be5-43bb-832c-2e013c8cdac5</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

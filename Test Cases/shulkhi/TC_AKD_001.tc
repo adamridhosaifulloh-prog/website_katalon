@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description></description>
+   <description>Menguji perpindahan tab kelas secara dinamis di halaman akademik publik (7 -&gt; 8B -&gt; 9A)</description>
    <name>TC_AKD_001</name>
    <tag></tag>
    <integratedEntity>

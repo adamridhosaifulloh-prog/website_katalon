@@ -17,12 +17,31 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
+import java.time.LocalDate as LocalDate
 
-WebUI.openBrowser(null)
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('http://localhost/web-mts-alhuda/akademik')
 
+WebUI.waitForElementVisible(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/button_tab-table'), 10)
+
+// Mode bawaan Papan Mingguan tampil
+WebUI.verifyElementVisible(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/div_panelBoard'))
+
+// Pindah ke Tabel Ringkas
 WebUI.click(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/button_tab-table'))
 
+WebUI.verifyElementAttributeValue(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/button_tab-table'), 'aria-selected', 'true', 5)
+
+WebUI.verifyElementVisible(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/div_panelTable'))
+
+// Kembali ke Papan Mingguan
 WebUI.click(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/button_tab-board'))
 
+WebUI.verifyElementAttributeValue(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/button_tab-board'), 'aria-selected', 'true', 5)
+
+WebUI.verifyElementVisible(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/div_panelBoard'))
+
+WebUI.closeBrowser()

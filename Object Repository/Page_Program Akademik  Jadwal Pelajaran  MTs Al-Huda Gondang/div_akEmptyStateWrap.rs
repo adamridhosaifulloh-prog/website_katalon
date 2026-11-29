@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_akEmptyStateWrap</name>
+   <tag></tag>
+   <elementGuidId>d414d21c-f467-4931-a164-b373f1b2bdaf</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='akEmptyStateWrap']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#akEmptyStateWrap</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>d3db16fc-aa8e-48bd-8ba6-ac34ac233db6</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

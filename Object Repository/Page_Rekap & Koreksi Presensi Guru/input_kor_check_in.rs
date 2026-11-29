@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_kor_check_in</name>
+   <tag></tag>
+   <elementGuidId>d6c51244-2efc-45a5-bfd5-7975667f1223</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='kor_check_in']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#kor_check_in</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>74bbfa61-4c95-4c93-bb9f-bd2c57eb95e1</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

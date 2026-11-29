@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>strong_akMetaJp</name>
+   <tag></tag>
+   <elementGuidId>024c9f10-13f6-41cd-abab-301e38e70ff4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='akMetaJp']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#akMetaJp</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>strong</value>
+      <webElementGuid>72209326-2212-44f4-a48e-2effd84841d7</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

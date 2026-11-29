@@ -17,14 +17,18 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
+import java.time.LocalDate as LocalDate
 
-WebUI.openBrowser(null)
+WebUI.openBrowser('')
+
+WebUI.maximizeWindow()
 
 WebUI.navigateToUrl('http://localhost/web-mts-alhuda/akademik')
 
-WebUI.assertElementText(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/h3_Rumpun PAI  Kepesantrenan'), 
-    'Rumpun PAI & Kepesantrenan', 0)
+WebUI.scrollToElement(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/h3_Rumpun PAI  Kepesantrenan'), 5)
 
-WebUI.assertElementText(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/h3_Rumpun Umum, Sains  Muatan Lokal'), 
-    'Rumpun Umum, Sains & Muatan Lokal', 0)
+WebUI.verifyElementText(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/h3_Rumpun PAI  Kepesantrenan'), 'Rumpun PAI & Kepesantrenan')
 
+WebUI.verifyElementText(findTestObject('Page_Program Akademik  Jadwal Pelajaran  MTs Al-Huda Gondang/h3_Rumpun Umum, Sains  Muatan Lokal'), 'Rumpun Umum, Sains & Muatan Lokal')
+
+WebUI.closeBrowser()

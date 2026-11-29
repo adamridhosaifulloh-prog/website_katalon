@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>strong_prStatTerlambat</name>
+   <tag></tag>
+   <elementGuidId>c7bd0c45-4d40-4ac1-a01c-ec4b79804513</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prStatTerlambat']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prStatTerlambat</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>strong</value>
+      <webElementGuid>1f172174-e66a-4178-824a-c6c14bf4c52b</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

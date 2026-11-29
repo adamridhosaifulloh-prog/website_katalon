@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_prNextDateBtn</name>
+   <tag></tag>
+   <elementGuidId>dae9dfe5-c35b-423d-b9fe-f5209195108b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prNextDateBtn']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prNextDateBtn</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>e2bddf73-0d26-48b8-b494-1e5e5d7dd028</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

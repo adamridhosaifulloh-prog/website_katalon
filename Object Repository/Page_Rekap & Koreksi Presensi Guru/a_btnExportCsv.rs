@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_btnExportCsv</name>
+   <tag></tag>
+   <elementGuidId>e5869090-0388-45f4-866b-90b379f23249</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='btnExportCsv']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#btnExportCsv</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>6292bc25-93e8-413d-ac6e-76c55cc03d06</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

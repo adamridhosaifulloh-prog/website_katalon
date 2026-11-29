@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_prDatePicker</name>
+   <tag></tag>
+   <elementGuidId>e2482ad3-7007-410c-b5b9-7109bc60a883</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='prDatePicker']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#prDatePicker</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>33e5dbca-8422-4a55-88be-0d62840d1c68</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

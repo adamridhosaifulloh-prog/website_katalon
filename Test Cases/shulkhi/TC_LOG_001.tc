@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description></description>
+   <description>Login Admin MTs Al-Huda (Helper untuk modul Presensi)</description>
    <name>TC_LOG_001</name>
    <tag></tag>
    <integratedEntity>
@@ -8,25 +8,24 @@
       <properties>
          <entry>
             <key>createdByName</key>
-            <value>E ADAM RIDHO SAIFULLOH</value>
+            <value>E MUHAMMAD NUR SHULKHI MAULANA</value>
          </entry>
          <entry>
             <key>lastModifiedByName</key>
-            <value>E ADAM RIDHO SAIFULLOH</value>
+            <value>E MUHAMMAD NUR SHULKHI MAULANA</value>
          </entry>
          <entry>
             <key>createdByUuid</key>
-            <value>e2917696-9b35-4aa9-9192-fff9ee839ff4</value>
+            <value>8fcf8622-a6cd-4ce7-ba1f-5f177d58191c</value>
          </entry>
          <entry>
             <key>lastModifiedByUuid</key>
-            <value>e2917696-9b35-4aa9-9192-fff9ee839ff4</value>
+            <value>8fcf8622-a6cd-4ce7-ba1f-5f177d58191c</value>
          </entry>
       </properties>
       <type>TESTCASE</type>
    </integratedEntity>
    <comment></comment>
-   <origin>WEB_RECORDER</origin>
    <recordOption>OTHER</recordOption>
    <testCaseGuid>d00b24b0-ee87-470d-a81b-eea1adeb4878</testCaseGuid>
 </TestCaseEntity>

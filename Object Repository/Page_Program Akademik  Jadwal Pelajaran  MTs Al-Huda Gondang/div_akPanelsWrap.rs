@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_akPanelsWrap</name>
+   <tag></tag>
+   <elementGuidId>17f0b306-929e-4c84-94db-eacc35aaa235</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='akPanelsWrap']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#akPanelsWrap</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>9b0b4314-0b81-458b-86fc-ada818f87400</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

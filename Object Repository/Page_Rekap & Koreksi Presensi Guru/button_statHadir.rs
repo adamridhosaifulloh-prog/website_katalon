@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_statHadir</name>
+   <tag></tag>
+   <elementGuidId>ff552240-bc4e-4cb6-b9f3-dc57b8663d62</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@data-card-filter='hadir']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button[data-card-filter='hadir']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>dc4ab71f-3a8f-496b-96c3-c327ea98606c</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
