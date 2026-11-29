@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Menguji validasi nama pengguna kosong atau hanya angka '12345' (Bug D-004)</description>
+   <name>TC_USR_002</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>E ADAM RIDHO SAIFULLOH</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>E ADAM RIDHO SAIFULLOH</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>e2917696-9b35-4aa9-9192-fff9ee839ff4</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>e2917696-9b35-4aa9-9192-fff9ee839ff4</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>01824d27-2c1c-41ff-bb25-030eac2f2396</testCaseGuid>
+</TestCaseEntity>

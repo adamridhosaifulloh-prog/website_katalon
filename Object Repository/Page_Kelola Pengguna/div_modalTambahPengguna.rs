@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_modalTambahPengguna</name>
+   <tag></tag>
+   <elementGuidId>f9946418-cbb8-4cb3-bb86-bdd8dc5892e5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='modalTambahPengguna']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#modalTambahPengguna</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>1ae1e6f3-147c-4416-8f74-c23a449b1fba</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

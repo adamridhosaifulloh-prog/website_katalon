@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_confirm_password</name>
+   <tag></tag>
+   <elementGuidId>ebf61a80-675f-4f3e-8112-2913affd03bc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='confirm_password']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#confirm_password</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>6d612668-cfa4-4127-9946-b902b7927eb9</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_new_password</name>
+   <tag></tag>
+   <elementGuidId>b71e4b2d-3b2f-42e5-b5c8-959bbd73bcb8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='new_password']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#new_password</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>cf911a3f-33dc-4999-9f69-574704738f3c</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

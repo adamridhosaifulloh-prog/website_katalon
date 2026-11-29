@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_modal_name</name>
+   <tag></tag>
+   <elementGuidId>9197a170-1fd5-4abd-ba39-346e5799c114</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='modal_name']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#modal_name</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>2f36c6e9-8ba7-4f18-82b1-39b70eee76da</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

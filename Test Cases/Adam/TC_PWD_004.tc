@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Menguji ganti kata sandi baru kurang dari 6 karakter (Bug D-003)</description>
+   <name>TC_PWD_004</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>E ADAM RIDHO SAIFULLOH</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>E ADAM RIDHO SAIFULLOH</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>e2917696-9b35-4aa9-9192-fff9ee839ff4</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>e2917696-9b35-4aa9-9192-fff9ee839ff4</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1a62cb7-81a3-4784-ac7f-42eab315fc71</testCaseGuid>
+</TestCaseEntity>

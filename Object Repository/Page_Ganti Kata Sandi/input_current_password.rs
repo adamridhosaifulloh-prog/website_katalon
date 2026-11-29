@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_current_password</name>
+   <tag></tag>
+   <elementGuidId>ec5123b2-cd1f-4d57-8567-facdcce38bc2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id='current_password']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#current_password</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>b396515d-533e-44ff-9b01-8f1cd5a56dde</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
